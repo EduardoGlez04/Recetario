@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recetas — Nivel Medio</title>
+  <link rel="stylesheet" href="Medio.css">
+</head>
+<body>
+
+  <!-- ÍNDICE / MENÚ SUPERIOR -->
+  <header class="menu-superior">
+    <div class="contenedor-menu">
+      <div class="col-izquierda">
+        <a href="Index.html" class="btn-menu btn-inicio">Inicio</a>
+        <a href="Recetas.html#creditos" class="btn-menu btn-creditos">Créditos</a>
+      </div>
+
+      <div class="col-centro">
+        <div class="barra-niveles">Niveles</div>
+        <div class="fila-dificultad">
+          <a href="Fácil.html" class="btn-menu btn-nivel">Fácil</a>
+          <span class="btn-menu btn-nivel activo" aria-current="page" aria-disabled="true">Medio</span>
+          <a href="Dificil.html" class="btn-menu btn-nivel">Difícil</a>
+        </div>
+      </div>
+
+      <div class="col-derecha">
+        <a href="Bebidas.html" class="btn-menu btn-bebidas">Bebidas</a>
+        <a href="Recetas.html" class="btn-menu btn-favoritas">Favoritas</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="recetas-medio" class="contenido-principal">
+    <!-- PORTADA MEDIO CON 3 BOTONES CENTRADOS -->
+    <section class="seccion-portada-medio">
+      <h1 class="titulo-medio">Medio</h1>
+
+      <nav class="accesos-recetas" aria-label="Ir a cada receta de nivel medio">
+        <a href="#pambazos-papa-longaniza" class="btn-receta-medio">
+          Pambazos de papa con longaniza
+        </a>
+
+        <a href="#sopes-con-pollo" class="btn-receta-medio">
+          Sopes con pollo
+        </a>
+
+        <a href="#cochinita-pibil" class="btn-receta-medio">
+          Cochinita pibil
+        </a>
+      </nav>
+    </section>
+
+    <!-- RECETA 1: PAMBAZOS DE PAPA CON LONGANIZA -->
+    <article id="pambazos-papa-longaniza" class="tarjeta-receta">
+      <div class="encabezado-receta">
+        <div class="espacio-imagen">
+          <img src="Pambazo.jpg" alt="Pambazos de papa con longaniza" class="img-receta">
+        </div>
+
+        <div class="titulo-y-resumen">
+          <h2>Pambazos de papa con longaniza</h2>
+          <p class="subtitulo-receta">Marca los ingredientes conforme los vayas consiguiendo.</p>
+        </div>
+      </div>
+
+      <hr class="divisor-receta">
+
+      <div class="cuerpo-receta">
+        <div class="bloque-ingredientes">
+          <div class="cabecera-lista">
+            <h3>Ingredientes</h3>
+            <label class="check-todo">
+              <input type="checkbox" class="seleccionar-todos">
+              <span>Marcar todos</span>
+            </label>
+          </div>
+
+          <ul class="lista-ingredientes">
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>4 papas medianas</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ kg de longaniza</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Pan para pambazo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ de cebolla finamente picada</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>8 chiles guajillos (sin venas ni cebollas)</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>2 chiles anchos</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>2 dientes de ajo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>¼ de cebolla</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ cucharada de comino molido</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Sal al gusto</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Lechuga finamente picada</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Crema</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Queso fresco rallado</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Salsa verde o roja al gusto</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bloque-preparacion">
+          <h3>Preparación</h3>
+          <ol class="lista-preparacion">
+            <li>Poner a cocer las papas hasta que estén suaves, una vez cocidas pelarlas y picar en cubos chicos, conservar.</li>
+            <li>En una sartén caliente (sin agregar grasa extra al principio), sofríe la longaniza desmenuzada a fuego medio hasta que suelte su propia grasa y comience a dorarse.</li>
+            <li>Agrega la cebolla y cocina por 3 minutos hasta que esté transparente.</li>
+            <li>Incorpora las papas en cubos. Mezcla bien para que absorban el sabor y la grasa de la longaniza; puedes machacar algunas papas ligeramente para darle cuerpo al relleno. Rectifica la sal, cocina 5 minutos más y reserva.</li>
+            <li>Para el adobo, hidrata los chiles guajillos (y anchos) en agua caliente durante 10 minutos hasta que estén suaves.</li>
+            <li>Licúa los chiles junto con los dientes de ajo, el trozo de cebolla, la sal, el comino y un poco del agua donde se remojaron. La salsa debe quedar espesa (no aguada) para que se adhiera bien al pan sin remojarlo en exceso.</li>
+            <li>Cuela el adobo y fríelo en una cacerola con una cucharada de aceite durante 5 minutos a fuego medio. Reserva y deja entibiar.</li>
+            <li>Abre los panes por la mitad a lo largo y con una brocha aplica el adobo en el pan, poner a freír en un comal a fuego medio junto con la papa con longaniza.</li>
+            <li>Una vez caliente rellenar el pan con la papa y acompañar con la lechuga, crema, queso y salsa al gusto.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="pie-receta">
+        <a href="#recetas-medio" class="btn-subir">↑ Ir a recetas</a>
+      </div>
+    </article>
+
+    <!-- RECETA 2: SOPES CON POLLO -->
+    <article id="sopes-con-pollo" class="tarjeta-receta">
+      <div class="encabezado-receta">
+        <div class="espacio-imagen">
+          <img src="Sopes.jpg" alt="Sopes con pollo" class="img-receta">
+        </div>
+
+        <div class="titulo-y-resumen">
+          <h2>Sopes con pollo</h2>
+          <p class="subtitulo-receta">Marca los ingredientes conforme los vayas consiguiendo.</p>
+        </div>
+      </div>
+
+      <hr class="divisor-receta">
+
+      <div class="cuerpo-receta">
+        <div class="bloque-ingredientes">
+          <div class="cabecera-lista">
+            <h3>Ingredientes</h3>
+            <label class="check-todo">
+              <input type="checkbox" class="seleccionar-todos">
+              <span>Marcar todos</span>
+            </label>
+          </div>
+
+          <ul class="lista-ingredientes">
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 kg de masa</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 pechuga de pollo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ kg de frijoles negros refritos (isidora)</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Queso canasto</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Crema</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Lechuga</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Salsa verde cruda</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ cebolla finamente picada</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bloque-preparacion">
+          <h3>Preparación</h3>
+          <ol class="lista-preparacion">
+            <li>En una olla exprés poner a cocer la pechuga con 1 cucharada cafetera del sal de colima, dejar que suene por 15 minutos. Una vez cocido el pollo, desmenuzar y conservar.</li>
+            <li>Colocar la masa en un bowl con 3 dedos de sal fina y ¼ de agua. Revolver bien hasta que quede bien integrado.</li>
+            <li>Poner a calentar un comal y con la masa hacer tortillas del mismo tamaño y poner en el comal a que se pre cosan.</li>
+            <li>Una vez hechos, pellizcar las orillas.</li>
+            <li>En un sartén vertir un poco de aceite y colocar la cebolla a que se sofria, cuando empiece a cambiar de color, echar los frijoles y mover bien, reservar.</li>
+            <li>En un comal poner un poco de aceite bien embarrado e ir colocando los sopes para que se frían, agregar los frijoles, el pollo y servir.</li>
+            <li>Acompañar con lechuga, queso, crema y salsa al gusto</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="pie-receta">
+        <a href="#recetas-medio" class="btn-subir">↑ Ir a recetas</a>
+      </div>
+    </article>
+
+    <!-- RECETA 3: COCHINITA PIBIL -->
+    <article id="cochinita-pibil" class="tarjeta-receta">
+      <div class="encabezado-receta">
+        <div class="espacio-imagen">
+          <img src="Cochinita pibil.png" alt="Cochinita pibil" class="img-receta">
+        </div>
+
+        <div class="titulo-y-resumen">
+          <h2>Cochinita pibil</h2>
+          <p class="subtitulo-receta">Marca los ingredientes conforme los vayas consiguiendo.</p>
+        </div>
+      </div>
+
+      <hr class="divisor-receta">
+
+      <div class="cuerpo-receta">
+        <div class="bloque-ingredientes">
+          <div class="cabecera-lista">
+            <h3>Ingredientes</h3>
+            <label class="check-todo">
+              <input type="checkbox" class="seleccionar-todos">
+              <span>Marcar todos</span>
+            </label>
+          </div>
+
+          <ul class="lista-ingredientes">
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 kg de cabeza de lomo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ barra de achiote</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>2 dientes de ajo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ de cebolla</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>6 pimientas gordas</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>2 clavos</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 pizca de comino</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>2 tazas de jugo de naranja</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bloque-preparacion">
+          <h3>Preparación</h3>
+          <ol class="lista-preparacion">
+            <li>Licuar el achiote, ajo, cebolla, pimienta, clavo, comino junto al jugo de naranja. Agregando sal al gusto.</li>
+            <li>Coloca la carne en una olla exprés y agrega la mezcla procurando cubrir toda la carne (agregar más jugo de naranja de ser necesario) y cocer durante 40 minutos aproximadamente, checar si ya está suave la carne y desmenuzar.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="pie-receta">
+        <a href="#recetas-medio" class="btn-subir">↑ Ir a recetas</a>
+      </div>
+    </article>
+  </main>
+
+  <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+
+  <script>
+    document.querySelectorAll(".tarjeta-receta").forEach((tarjeta) => {
+      const checkTodos = tarjeta.querySelector(".seleccionar-todos");
+      const checksIngredientes = tarjeta.querySelectorAll(".check-ingrediente");
+
+      if (!checkTodos || checksIngredientes.length === 0) return;
+
+      checkTodos.addEventListener("change", () => {
+        checksIngredientes.forEach((item) => {
+          item.checked = checkTodos.checked;
+        });
+      });
+
+      checksIngredientes.forEach((item) => {
+        item.addEventListener("change", () => {
+          checkTodos.checked = Array.from(checksIngredientes).every((c) => c.checked);
+        });
+      });
+    });
+
+    (function () {
+      const audio = document.getElementById("musica-fondo");
+      if (!audio) return;
+
+      const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+      const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+      if (tiempoGuardado) {
+        audio.currentTime = parseFloat(tiempoGuardado) || 0;
+      }
+
+      function iniciarMusica() {
+        audio.play().then(() => {
+          sessionStorage.setItem("benys_audio_activa", "true");
+        }).catch(() => {});
+      }
+
+      if (estabaActiva === "true") {
+        iniciarMusica();
+      }
+
+      function alInteractuar() {
+        iniciarMusica();
+        document.removeEventListener("pointerdown", alInteractuar);
+        document.removeEventListener("keydown", alInteractuar);
+      }
+
+      document.addEventListener("pointerdown", alInteractuar, { once: true });
+      document.addEventListener("keydown", alInteractuar, { once: true });
+
+      window.addEventListener("beforeunload", () => {
+        sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,393 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fondo en tonos verdes (listo para agregar tu imagen personalizada encima) */
+body {
+  font-family: "Times New Roman", Georgia, serif;
+  min-height: 100vh;
+  background: linear-gradient(155deg, #163326 0%, #234d39 52%, #12291e 100%);
+  /* Cuando tengas tu imagen de fondo, puedes anteponerla aquí:
+     background:
+       linear-gradient(rgba(18, 41, 30, 0.55), rgba(18, 41, 30, 0.65)),
+       url("tu-fondo-verde.jpg") center / cover no-repeat fixed,
+       linear-gradient(155deg, #163326 0%, #234d39 52%, #12291e 100%);
+  */
+  color: #111111;
+}
+
+/* ÍNDICE / MENÚ SUPERIOR EN TONO VERDE SEMITRANSPARENTE */
+.menu-superior {
+  background-color: rgba(15, 42, 29, 0.84);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 18px clamp(16px, 3vw, 36px);
+  border-bottom: 1px solid rgba(223, 214, 199, 0.22);
+}
+
+.contenedor-menu {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(125px, 165px) 1fr minmax(145px, 190px);
+  gap: clamp(16px, 3vw, 36px);
+  align-items: center;
+}
+
+.col-izquierda {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.btn-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background-color: #dfd6c7;
+  color: #161b1d;
+  font-size: clamp(1rem, 1.3vw, 1.25rem);
+  font-weight: 500;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-menu:hover {
+  background-color: #8ec5a8;
+  color: #0d2419;
+  transform: translateY(-1px);
+}
+
+.btn-menu.activo {
+  background-color: #8ec5a8;
+  color: #0d2419;
+  pointer-events: none;
+  user-select: none;
+  cursor: default;
+  transform: none;
+  opacity: 0.92;
+}
+
+.btn-inicio,
+.btn-creditos {
+  height: 46px;
+  width: 100%;
+}
+
+.col-centro {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.barra-niveles {
+  background-color: #dfd6c7;
+  color: #161b1d;
+  font-size: clamp(1.05rem, 1.35vw, 1.25rem);
+  text-align: center;
+  padding: 8px 16px;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.fila-dificultad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(110px, 1fr));
+  gap: clamp(14px, 3vw, 48px);
+  width: 100%;
+}
+
+.btn-nivel {
+  width: 100%;
+  height: 52px;
+  padding: 0 14px;
+}
+
+.col-derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.col-derecha .btn-bebidas,
+.col-derecha .btn-favoritas {
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 8px;
+}
+
+/* CONTENIDO PRINCIPAL CENTRADO */
+.contenido-principal {
+  max-width: 1080px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 36px clamp(16px, 4vw, 32px) 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 3 BOTONES DE RECETAS ALINEADOS AL CENTRO */
+.seccion-portada-facil {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto 56px;
+}
+
+.titulo-facil {
+  text-align: center;
+  font-size: clamp(2rem, 3.2vw, 2.6rem);
+  color: #f4f8fa;
+  margin-bottom: 32px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.accesos-zigzag {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.btn-receta-facil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  background-color: #dfd6c7;
+  color: #0d2419;
+  font-size: clamp(1.05rem, 1.45vw, 1.28rem);
+  font-weight: 600;
+  padding: 18px 26px;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  width: 100%;
+  max-width: 580px;
+}
+
+.btn-receta-facil:hover {
+  background-color: #8ec5a8;
+  color: #0b1f15;
+  transform: translateY(-2px);
+}
+
+.zigzag-izq,
+.zigzag-der,
+.zigzag-izq-bajo {
+  align-self: center;
+}
+
+/* TARJETAS DE RECETA CENTRADAS */
+.tarjeta-receta {
+  scroll-margin-top: 24px;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto 44px;
+  background-color: #dfd6c7;
+  color: #0d2419;
+  border-radius: 14px;
+  padding: clamp(20px, 3vw, 30px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+}
+
+.encabezado-receta {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 24px;
+  align-items: center;
+  padding-bottom: 22px;
+  border-bottom: 2px solid rgba(13, 36, 25, 0.18);
+}
+
+/* Espacio reservado para la imagen de cada receta */
+.espacio-imagen {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.galeria-doble {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.img-receta {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: rgba(13, 36, 25, 0.12);
+  border: 2px dashed rgba(13, 36, 25, 0.45);
+}
+
+.galeria-doble .img-receta {
+  height: 145px;
+}
+
+.etiqueta-foto {
+  font-size: 0.85rem;
+  color: rgba(13, 36, 25, 0.75);
+  text-align: center;
+}
+
+.titulo-y-resumen h2 {
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  margin-bottom: 8px;
+}
+
+.subtitulo-receta {
+  font-size: 1.05rem;
+  color: rgba(13, 36, 25, 0.82);
+}
+
+/* INGREDIENTES Y PREPARACIÓN */
+.cuerpo-receta {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) 1.35fr;
+  gap: 28px;
+  padding-top: 22px;
+}
+
+.cabecera-lista {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.bloque-ingredientes h3,
+.bloque-preparacion h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.cabecera-lista h3 {
+  margin-bottom: 0;
+}
+
+.check-todo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.subgrupo-ingredientes {
+  font-weight: 700;
+  margin: 12px 0 6px;
+}
+
+.lista-ingredientes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item-ingrediente {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.08rem;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.item-ingrediente input[type="checkbox"],
+.check-todo input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #234d39;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Tachar ingrediente cuando se marca */
+.item-ingrediente input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  opacity: 0.55;
+  color: #4a5a52;
+}
+
+.subtitulo-pasos {
+  font-size: 1.1rem;
+  margin: 14px 0 8px;
+}
+
+.subtitulo-pasos:first-of-type {
+  margin-top: 4px;
+}
+
+.lista-preparacion {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.pie-receta {
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(13, 36, 25, 0.15);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-subir {
+  text-decoration: none;
+  color: #163326;
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+
+.btn-subir:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 820px) {
+  .contenedor-menu {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .fila-dificultad {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .col-derecha .btn-bebidas,
+  .col-derecha .btn-favoritas {
+    height: 48px;
+  }
+
+  .btn-receta-facil {
+    width: 100%;
+  }
+
+  .encabezado-receta,
+  .cuerpo-receta {
+    grid-template-columns: 1fr;
+  }
+}

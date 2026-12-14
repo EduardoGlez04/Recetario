@@ -1,0 +1,330 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #162c38;
+  background-image: url("Fondo Cocina.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f4f8fa;
+}
+
+/* Menú superior */
+.menu-superior {
+  padding: 14px 24px;
+  background-color: rgba(15, 28, 36, 0.88);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.contenedor-menu {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.col-izquierda,
+.col-centro {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.col-derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.col-derecha .btn-bebidas,
+.col-derecha .btn-favoritas {
+  width: 100%;
+  min-width: 160px;
+  height: 48px;
+  padding: 0 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.fila-dificultad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.barra-niveles,
+.btn-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  background-color: #dfd6c7;
+  color: #162c38;
+  transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-menu:hover {
+  transform: translateY(-2px);
+  background-color: #8ec5d6;
+  color: #09222c;
+  opacity: 0.96;
+}
+
+/* Contenido principal */
+.area-contenido {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 14px 24px 80px;
+}
+
+.favoritas {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 6px;
+  text-align: center;
+}
+
+.titulo-favoritas {
+  display: inline-block;
+  margin: 0 auto 22px;
+  padding: 12px 32px;
+  background-color: #dfd6c7;
+  color: #09222c;
+  border-radius: 12px;
+  font-size: 2.2rem;
+  font-weight: 700;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+}
+
+.grid-favoritas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta-platillo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  background-color: rgba(15, 28, 36, 0.86);
+  border: 1px solid rgba(223, 214, 199, 0.3);
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.btn-favorita {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 10px 16px;
+  background-color: #dfd6c7;
+  color: #09222c;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.08rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-favorita:hover {
+  transform: translateY(-2px);
+  background-color: #8ec5d6;
+  color: #09222c;
+  opacity: 0.96;
+}
+
+.foto-platillo {
+  width: 152px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #dfd6c7;
+  flex-shrink: 0;
+}
+
+/* Sección Créditos */
+#creditos {
+  scroll-margin-top: 28px;
+}
+
+.seccion-creditos {
+  max-width: 1000px;
+  margin: 220px auto 0;
+  padding: 36px 24px;
+  background-color: rgba(15, 28, 36, 0.94);
+  color: #f4f8fa;
+  border-radius: 18px;
+  border: 1px solid rgba(223, 214, 199, 0.35);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+  text-align: center;
+}
+
+.seccion-creditos h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 0 0 8px;
+  color: #dfd6c7;
+}
+
+.subtitulo-creditos {
+  text-align: center;
+  color: #dfd6c7;
+  opacity: 0.88;
+  margin: 0 0 28px;
+}
+
+.grid-creditos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.grupo-redes {
+  background-color: rgba(223, 214, 199, 0.08);
+  border: 1px solid rgba(223, 214, 199, 0.22);
+  border-radius: 14px;
+  padding: 22px;
+  text-align: center;
+}
+
+.grupo-redes h3 {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+  color: #dfd6c7;
+  border-bottom: 1px solid rgba(223, 214, 199, 0.25);
+  padding-bottom: 8px;
+  text-align: center;
+}
+
+.lista-redes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.enlace-red {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #f4f8fa;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.enlace-red:hover {
+  background-color: rgba(223, 214, 199, 0.16);
+  transform: translateY(-2px);
+}
+
+.texto-red {
+  text-align: center;
+}
+
+.icono-red {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.icono-red svg {
+  width: 20px;
+  height: 20px;
+}
+
+.icono-ig {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+
+.icono-fb {
+  background-color: #1877f2;
+}
+
+.icono-yt {
+  background-color: #ff0000;
+}
+
+.pie-creditos {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.btn-volver-arriba {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #dfd6c7;
+  color: #162c38;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 8px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-volver-arriba:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+/* Responsivo */
+@media (max-width: 860px) {
+  .contenedor-menu,
+  .grid-favoritas {
+    grid-template-columns: 1fr;
+  }
+
+  .favoritas {
+    min-height: auto;
+  }
+
+  .tarjeta-platillo {
+    flex-direction: column;
+  }
+
+  .foto-platillo {
+    width: 100%;
+    max-width: 260px;
+    height: 145px;
+  }
+
+  .seccion-creditos {
+    margin-top: 130px;
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetario</title>
+    <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+    <video class="video-fondo" autoplay muted loop playsinline>
+        <source src="Video Portada Cocina.mp4" type="video/mp4">
+    </video>
+
+    <div class="capa-oscura"></div>
+
+    <main class="contenido">
+        <h1> "BENY´S FOOD" </h1>
+        <h3 class="boton-inferior-izq">
+            <a href="Recetas.html">¡Let´s Cook! </a>
+        </h3>
+        
+        <p class="datos-esquina">
+            Eduardo Benur González Hernández <br>
+            eduardo.gonzalez@estudiantxs.uacm.edu.mx
+        </p>
+
+        <h4 id="fecha-hora" class="reloj-tiempo-real"></h4>
+    </main>
+
+    <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+    
+    <script>
+      function actualizarFechaHora() {
+        const elemento = document.getElementById("fecha-hora");
+        if (!elemento) return;
+
+        const ahora = new Date();
+        const fecha = ahora.toLocaleDateString("es-MX", {
+          weekday: "long",
+          day: "2-digit",
+          month: "long",
+          year: "numeric"
+        });
+
+        const horas12 = String(ahora.getHours() % 12 || 12).padStart(2, "0");
+        const minutos = String(ahora.getMinutes()).padStart(2, "0");
+        const segundos = String(ahora.getSeconds()).padStart(2, "0");
+
+        const horaFormateada = `${horas12}:${minutos}:${segundos}`;
+
+        elemento.innerHTML = `
+          <span class="fecha-reloj">${fecha}</span>
+          <span class="hora-reloj">${horaFormateada}</span>
+        `;
+      }
+
+      actualizarFechaHora();
+      setInterval(actualizarFechaHora, 1000);
+
+      (function () {
+        const audio = document.getElementById("musica-fondo");
+        if (!audio) return;
+
+        const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+        const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+        if (tiempoGuardado) {
+          audio.currentTime = parseFloat(tiempoGuardado) || 0;
+        }
+
+        function iniciarMusica() {
+          audio.play().then(() => {
+            sessionStorage.setItem("benys_audio_activa", "true");
+          }).catch(() => {});
+        }
+
+        if (estabaActiva === "true") {
+          iniciarMusica();
+        }
+
+        function alInteractuar() {
+          iniciarMusica();
+          document.removeEventListener("pointerdown", alInteractuar);
+          document.removeEventListener("keydown", alInteractuar);
+        }
+
+        document.addEventListener("pointerdown", alInteractuar, { once: true });
+        document.addEventListener("keydown", alInteractuar, { once: true });
+
+        window.addEventListener("beforeunload", () => {
+          sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+        });
+      })();
+    </script>
+
+</body>
+</html>

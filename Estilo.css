@@ -1,0 +1,91 @@
+.video-fondo {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  pointer-events: none;
+}
+
+h1 {
+  position: absolute;
+  top: 75px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  padding: 0.65rem 1.6rem;
+  border-radius: 999px;
+  text-align: center;
+  background-color: beige;
+}
+
+.boton-inferior-izq {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  margin: 0;
+}
+
+.boton-inferior-izq a {
+  display: inline-block;
+  background-color: #d95d39;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.boton-inferior-izq a:hover {
+  background-color: #bf4927;
+  transform: translateY(-2px);
+}
+
+.datos-esquina {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.65rem;
+  line-height: 1.35;
+  background-color: rgba(16, 37, 43, 0.85);
+  color: #fff8eb;
+  border-radius: 8px;
+  max-width: 45vw;
+  z-index: 2;
+}
+
+.reloj-tiempo-real {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  margin: 0;
+  padding: 0.5rem 0.9rem;
+  text-align: right;
+  color: #fff8eb;
+  background-color: rgba(16, 37, 43, 0.85);
+  border-radius: 12px;
+  z-index: 2;
+}
+
+.fecha-reloj {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.hora-reloj {
+  display: block;
+  font-size: 0.88rem;
+  opacity: 0.9;
+  margin-top: 2px;
+  font-variant-numeric: tabular-nums;
+}

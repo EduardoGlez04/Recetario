@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recetas — Nivel Fácil</title>
+  <link rel="stylesheet" href="Fácil.css">
+</head>
+<body>
+
+  <!-- ÍNDICE / MENÚ SUPERIOR -->
+  <header class="menu-superior">
+    <div class="contenedor-menu">
+      <div class="col-izquierda">
+        <a href="Index.html" class="btn-menu btn-inicio">Inicio</a>
+        <a href="Recetas.html#creditos" class="btn-menu btn-creditos">Créditos</a>
+      </div>
+
+      <div class="col-centro">
+        <div class="barra-niveles">Niveles</div>
+        <div class="fila-dificultad">
+          <span class="btn-menu btn-nivel activo" aria-current="page" aria-disabled="true">Fácil</span>
+          <a href="Medio.html" class="btn-menu btn-nivel">Medio</a>
+          <a href="Dificil.html" class="btn-menu btn-nivel">Difícil</a>
+        </div>
+      </div>
+
+      <div class="col-derecha">
+        <a href="Bebidas.html" class="btn-menu btn-bebidas">Bebidas</a>
+        <a href="Recetas.html" class="btn-menu btn-favoritas">Favoritas</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="recetas-facil" class="contenido-principal">
+    <!-- PORTADA FÁCIL CON 3 BOTONES -->
+    <section class="seccion-portada-facil">
+      <h1 class="titulo-facil">Fácil</h1>
+
+      <nav class="accesos-zigzag" aria-label="Ir a cada receta fácil">
+        <a href="#fajitas-pollo" class="btn-receta-facil zigzag-izq">
+          Fajitas de pollo y nopales con longaniza
+        </a>
+
+        <a href="#espagueti-blanco" class="btn-receta-facil zigzag-der">
+          Espagueti (blanco)
+        </a>
+
+        <a href="#tacos-dorados" class="btn-receta-facil zigzag-izq-bajo">
+          Tacos dorados de pollo con guacamole
+        </a>
+      </nav>
+    </section>
+
+    <!-- RECETA 1: 2 IMÁGENES -->
+    <article id="fajitas-pollo" class="tarjeta-receta">
+      <div class="encabezado-receta">
+        <div class="espacio-imagen galeria-doble">
+          <img src="Fajitas de pollo.png" alt="Fajitas de pollo" class="img-receta">
+          <img src="Nopales con longaniza.jpg" alt="Nopales con longaniza" class="img-receta">
+        </div>
+
+        <div class="titulo-y-resumen">
+          <h2>Fajitas de pollo y nopales con longaniza</h2>
+          <p class="subtitulo-receta">Marca los ingredientes conforme los vayas consiguiendo.</p>
+        </div>
+      </div>
+
+      <div class="cuerpo-receta">
+        <div class="bloque-ingredientes">
+          <div class="cabecera-lista">
+            <h3>Ingredientes</h3>
+          </div>
+
+          <ul class="lista-ingredientes">
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 kg de pollo en fajitas</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>5 nopales</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>¼ de longaniza picada en pequeños trozos</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ cebolla finamente picada</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bloque-preparacion">
+          <h3>Preparación</h3>
+          <ol class="lista-preparacion">
+            <li>Cortar los nopales en tiras a lo largo y luego a lo ancho, dejándolos en forma de rectángulos chicos y poner a cocer en una olla chica con agua y una cucharada de sal de colima. Una vez cocidos, escurrir y apartar.</li>
+            <li>En una sartén verter suficiente aceite para sofreír la cebolla, ya que cambia de color, agregar la longaniza y mezclar hasta que se integren.</li>
+            <li>Una vez mezclados agregar los nopales y mover constantemente a fuego bajo para que suelten sus jugos y se integren.</li>
+            <li>Freír con poco aceite las fajitas y agregar sal al gusto.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="pie-receta">
+        <a href="#recetas-facil" class="btn-subir">↑ Ir a recetas</a>
+      </div>
+    </article>
+
+    <!-- RECETA 2: 1 IMAGEN -->
+    <article id="espagueti-blanco" class="tarjeta-receta">
+      <div class="encabezado-receta">
+        <div class="espacio-imagen">
+          <img src="Espagueti Blanco.jpg" alt="Espagueti blanco" class="img-receta">
+        </div>
+
+        <div class="titulo-y-resumen">
+          <h2>Espagueti (blanco)</h2>
+          <p class="subtitulo-receta">Marca los ingredientes conforme los vayas consiguiendo.</p>
+        </div>
+      </div>
+
+      <div class="cuerpo-receta">
+        <div class="bloque-ingredientes">
+          <div class="cabecera-lista">
+            <h3>Ingredientes</h3>
+          </div>
+
+          <ul class="lista-ingredientes">
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Un paquete de espagueti de la marca de su preferencia</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 taza de crema</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>¼ de queso manchego rebanado</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 rico pollo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>20 g de mantequilla aprox.</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bloque-preparacion">
+          <h3>Preparación</h3>
+          <ol class="lista-preparacion">
+            <li>Poner a cocer la pasta en agua con una cucharada cafetera de sal de colima. Dejar durante 15 minutos hasta que esté bien cocida.</li>
+            <li>Poner en una sartén a fuego bajo, un poco de agua y el rico pollo, ya que se esté deshaciendo agregar la mantequilla y ya derretida poner la pasta y revolver.</li>
+            <li>Finalmente se le agrega la crema y se sigue moviendo la pasta con cuidado para no romper, ni batir.</li>
+            <li>Ya integrados los ingredientes cubrir con algo de queso manchego y tapar, dejar 10 minutos a fuego bajo.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="pie-receta">
+        <a href="#recetas-facil" class="btn-subir">↑ Ir a recetas</a>
+      </div>
+    </article>
+
+    <!-- RECETA 3: 1 IMAGEN -->
+    <article id="tacos-dorados" class="tarjeta-receta">
+      <div class="encabezado-receta">
+        <div class="espacio-imagen">
+          <img src="Tacos dorados con guacamole.jpg" alt="Tacos dorados con guacamole" class="img-receta">
+        </div>
+
+        <div class="titulo-y-resumen">
+          <h2>Tacos dorados de pollo con guacamole</h2>
+          <p class="subtitulo-receta">Marca los ingredientes conforme los vayas consiguiendo.</p>
+        </div>
+      </div>
+
+      <div class="cuerpo-receta">
+        <div class="bloque-ingredientes">
+          <div class="cabecera-lista">
+            <h3>Ingredientes</h3>
+          </div>
+
+          <p class="subgrupo-ingredientes">Ingredientes tacos:</p>
+          <ul class="lista-ingredientes">
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Media pechuga de pollo sin piel</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Tortillas</span>
+              </label>
+            </li>
+          </ul>
+
+          <p class="subgrupo-ingredientes">Ingredientes guacamole:</p>
+          <ul class="lista-ingredientes">
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>½ kg de aguacate</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>Media cebolla</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 manojito de cilantro</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>1 diente de ajo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-ingrediente">
+                <input type="checkbox" class="check-ingrediente">
+                <span>2 Limones (al gusto)</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bloque-preparacion">
+          <h3>Preparación</h3>
+
+          <h4 class="subtitulo-pasos">Preparación tacos:</h4>
+          <ol class="lista-preparacion">
+            <li>Poner a cocer la pechuga con sal al gusto, ya cocida se desmenuza y se aparta.</li>
+            <li>Con la tortilla poner suficiente pollo para que no esté vacío ni relleno el taco, enrollar y repetir hasta terminar el pollo.</li>
+            <li>Calentar un sartén con aceite y ya caliente poner los tacos a freír, dorar al gusto y dejar escurrir el aceite.</li>
+            <li>Acompañar con crema, queso y guacamole.</li>
+          </ol>
+
+          <h4 class="subtitulo-pasos">Preparación guacamole:</h4>
+          <ol class="lista-preparacion">
+            <li>Colocar en la licuadora el ajo, limón, sal, cebolla, cilantro y aguacates.</li>
+            <li>Licuar hasta que sea una mezcla homogénea y servir.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="pie-receta">
+        <a href="#recetas-facil" class="btn-subir">↑ Ir a recetas</a>
+      </div>
+    </article>
+  </main>
+
+  <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+
+  <script>
+    (function () {
+      const audio = document.getElementById("musica-fondo");
+      if (!audio) return;
+
+      const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+      const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+      if (tiempoGuardado) {
+        audio.currentTime = parseFloat(tiempoGuardado) || 0;
+      }
+
+      function iniciarMusica() {
+        audio.play().then(() => {
+          sessionStorage.setItem("benys_audio_activa", "true");
+        }).catch(() => {});
+      }
+
+      if (estabaActiva === "true") {
+        iniciarMusica();
+      }
+
+      function alInteractuar() {
+        iniciarMusica();
+        document.removeEventListener("pointerdown", alInteractuar);
+        document.removeEventListener("keydown", alInteractuar);
+      }
+
+      document.addEventListener("pointerdown", alInteractuar, { once: true });
+      document.addEventListener("keydown", alInteractuar, { once: true });
+
+      window.addEventListener("beforeunload", () => {
+        sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+      });
+    })();
+  </script>
+
+</body>
+</html>

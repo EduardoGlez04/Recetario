@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tinga de Pollo - Recetas Favoritas</title>
+  <link rel="stylesheet" href="Tinga_De_Pollo.css">
+</head>
+<body class="receta-detallada">
+
+  <!-- Navegación Superior -->
+  <header class="navegacion-sitio">
+    <div class="contenedor-nav">
+      <a href="Recetas.html" class="logo-sitio">Recetas Favoritas</a>
+      <nav class="enlaces-sitio">
+        <a href="Index.html">Inicio</a>
+        <a href="Recetas.html" class="enlace-activo">Recetas</a>
+        <a href="Recetas.html#favoritas">Favoritos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="contenedor-principal">
+    <h1 class="titulo-platillo">Tinga de Pollo</h1>
+
+    <div class="cuadricula-receta">
+      <!-- Columna Izquierda: Imagen del Platillo -->
+      <div class="bloque-imagen">
+        <img src="Tinga de Pollo.png" alt="Tinga de pollo servida en tostadas con crema, queso y lechuga" class="imagen-visual">
+      </div>
+
+      <!-- Columna Derecha: Información de la Receta -->
+      <div class="bloque-datos">
+
+        <!-- Sección de Ingredientes con casillas circulares -->
+        <section class="seccion-ingredientes">
+          <h2>Ingredientes</h2>
+          <ul class="lista-ingredientes-check">
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 kg de pechuga de pollo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Sal de colima al gusto</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>3 jitomates</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 diente de ajo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>2 cebollas fileteadas</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>½ cebolla</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 lata pequeña de chiles chipotle</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Aceite</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Tostadas para acompañar</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Crema al gusto</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Queso de preferencia</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Lechuga para acompañar</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Salsa verde cruda</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Frijolitos refritos</span>
+              </label>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Sección de Instrucciones -->
+        <section class="seccion-instrucciones">
+          <h2>Instrucciones</h2>
+          <ol class="lista-pasos">
+            <li>Hierve la pechuga con 2 cucharadas cafeteras de sal de colima en la olla exprés durante 15 minutos a partir de que suena, una vez hecha desmenuza y reserva.</li>
+            <li>Licua el jitomate, el ajo, ½ cebolla, el caldo de pollo y el chipotle hasta que esté todo integrado.</li>
+            <li>En una cacerola poner un poco de aceite para que se cubra la base y sofreír la cebolla fileteada, agregar la salsa y después el pollo, sazonar y cocinar por 15 minutos moviéndole ocasionalmente.</li>
+            <li>Servir en la tostada con frijoles y adornar con crema, queso, lechuga y salsa verde (al gusto).</li>
+          </ol>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+
+  <script>
+    (function () {
+      const audio = document.getElementById("musica-fondo");
+      if (!audio) return;
+
+      const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+      const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+      if (tiempoGuardado) {
+        audio.currentTime = parseFloat(tiempoGuardado) || 0;
+      }
+
+      function iniciarMusica() {
+        audio.play().then(() => {
+          sessionStorage.setItem("benys_audio_activa", "true");
+        }).catch(() => {});
+      }
+
+      if (estabaActiva === "true") {
+        iniciarMusica();
+      }
+
+      function alInteractuar() {
+        iniciarMusica();
+        document.removeEventListener("pointerdown", alInteractuar);
+        document.removeEventListener("keydown", alInteractuar);
+      }
+
+      document.addEventListener("pointerdown", alInteractuar, { once: true });
+      document.addEventListener("keydown", alInteractuar, { once: true });
+
+      window.addEventListener("beforeunload", () => {
+        sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+      });
+    })();
+  </script>
+
+  <script src="Información_de_contacto.js"></script>
+
+</body>
+</html>

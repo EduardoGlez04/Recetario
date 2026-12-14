@@ -1,0 +1,326 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Times New Roman", Georgia, serif;
+  /* Tonos rojos de cocina */
+  background: radial-gradient(circle at top, #9e231d 0%, #7d1613 55%, #5c0e0c 100%);
+  color: #1f1410;
+  min-height: 100vh;
+}
+
+/* Menú superior */
+.menu-superior {
+  background-color: #7c1814;
+  padding: 16px 24px 20px;
+}
+
+.contenedor-menu {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 145px 1fr 165px;
+  gap: 24px;
+  align-items: center;
+}
+
+.col-izquierda {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background-color: #f7f3ec;
+  color: #1f1410;
+  font-size: 1.15rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-menu:hover,
+.btn-menu.activo {
+  background-color: #f0be8d;
+  transform: translateY(-1px);
+}
+
+.btn-inicio,
+.btn-creditos {
+  height: 42px;
+  width: 100%;
+}
+
+.col-centro {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.barra-niveles {
+  background-color: #f7f3ec;
+  color: #1f1410;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 6px 14px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.fila-dificultad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.btn-nivel {
+  height: 46px;
+  width: 100%;
+}
+
+.col-derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.col-derecha .btn-bebidas,
+.col-derecha .btn-favoritas {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border-radius: 8px;
+}
+
+/* Encabezado y botones extendidos */
+.contenedor-principal {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+
+.portada-nivel {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.titulo-nivel {
+  font-size: 2.5rem;
+  color: #fff7ed;
+  margin-bottom: 24px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.botones-recetas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.btn-ancla-receta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 760px;
+  padding: 14px 28px;
+  background-color: #f7f3ec;
+  color: #1f1410;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-ancla-receta:hover {
+  background-color: #f0be8d;
+  transform: translateY(-2px);
+}
+
+/* Tarjetas de receta */
+.tarjeta-receta {
+  background-color: #f8f4ed;
+  border-radius: 10px;
+  padding: 26px 32px;
+  margin-bottom: 36px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  scroll-margin-top: 20px;
+}
+
+.encabezado-tarjeta {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.marco-imagen {
+  width: 100%;
+  height: 155px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #e6dcd0;
+}
+
+.imagen-receta {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.info-receta h2 {
+  font-size: 1.9rem;
+  color: #1f1410;
+  margin-bottom: 8px;
+}
+
+.subtitulo-tarjeta {
+  font-size: 1.02rem;
+  color: #4f433d;
+}
+
+.divisor-receta {
+  border: none;
+  border-top: 1px solid #ded4c6;
+  margin: 22px 0 18px;
+}
+
+/* Dos columnas: Ingredientes y Preparación */
+.cuerpo-receta {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 36px;
+}
+
+.cabecera-lista {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.columna-ingredientes h3,
+.columna-preparacion h3 {
+  font-size: 1.35rem;
+  color: #1f1410;
+  margin-bottom: 14px;
+}
+
+.cabecera-lista h3 {
+  margin-bottom: 0;
+}
+
+.marcar-todos {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: #4f433d;
+  cursor: pointer;
+}
+
+.lista-ingredientes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lista-ingredientes label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  line-height: 1.4;
+  font-size: 1rem;
+}
+
+.lista-ingredientes input[type="checkbox"],
+.marcar-todos input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: #8f1d18;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.lista-ingredientes input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  color: #7c6f68;
+}
+
+.lista-preparacion {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.pie-tarjeta {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.btn-ir-arriba {
+  text-decoration: none;
+  color: #7c1814;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #9e231d;
+  background-color: #f2e8dc;
+  transition: background-color 0.2s ease;
+}
+
+.btn-ir-arriba:hover {
+  background-color: #e4d1be;
+}
+
+@media (max-width: 820px) {
+  .contenedor-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .col-izquierda {
+    flex-direction: row;
+  }
+
+  .fila-dificultad {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .encabezado-tarjeta,
+  .cuerpo-receta {
+    grid-template-columns: 1fr;
+  }
+
+  .marco-imagen {
+    height: 190px;
+  }
+
+  .btn-ancla-receta {
+    max-width: 100%;
+  }
+}

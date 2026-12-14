@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recetas</title>
+  <link rel="stylesheet" href="Recetas.css">
+</head>
+<body>
+
+  <header class="menu-superior">
+    <div class="contenedor-menu">
+      <!-- Columna izquierda: Inicio y Créditos -->
+      <div class="col-izquierda">
+        <a href="Index.html" class="btn-menu btn-inicio">Inicio</a>
+        <a href="#creditos" class="btn-menu btn-creditos">Créditos</a>
+      </div>
+
+      <!-- Centro: Barra Niveles y botones Fácil, Medio, Difícil -->
+      <div class="col-centro">
+        <div class="barra-niveles">Niveles</div>
+        <div class="fila-dificultad">
+          <a href="Fácil.html" class="btn-menu btn-nivel">Fácil</a>
+          <a href="Medio.html" class="btn-menu btn-nivel">Medio</a>
+          <a href="Dificil.html" class="btn-menu btn-nivel">Difícil</a>
+        </div>
+      </div>
+
+      <!-- Derecha: Bebidas -->
+      <div class="col-derecha">
+        <a href="Bebidas.html" class="btn-menu btn-bebidas">Bebidas</a>
+        <a href="Recetas.html" class="btn-menu btn-favoritas">Favoritas</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="area-contenido">
+    <section class="favoritas">
+      <h2 class="titulo-favoritas">Recetas Favoritas</h2>
+
+      <div class="grid-favoritas">
+        <!-- 1. Chilaquiles Verdes -->
+        <article class="tarjeta-platillo">
+          <a href="Chilaquiles_Verdes.html" class="btn-favorita">Chilaquiles Verdes</a>
+          <img src="Chilaquiles Verdes.jpg" alt="Chilaquiles Verdes" class="foto-platillo">
+        </article>
+
+        <!-- 2. Tinga de pollo -->
+        <article class="tarjeta-platillo">
+          <a href="Tinga_De_Pollo.html" class="btn-favorita">Tinga de pollo</a>
+          <img src="Tinga de Pollo.png" alt="Tinga de pollo" class="foto-platillo">
+        </article>
+
+        <!-- 3. Lasaña Poblana -->
+        <article class="tarjeta-platillo">
+          <a href="Lasaña_Poblana.html" class="btn-favorita">Lasaña Poblana</a>
+          <img src="Lasaña poblana.jpg" alt="Lasaña Poblana" class="foto-platillo">
+        </article>
+
+        <!-- 4. Pozole (Blanco) -->
+        <article class="tarjeta-platillo">
+          <a href="Pozole_Blanco.html" class="btn-favorita">Pozole (Blanco)</a>
+          <img src="Pozole.png" alt="Pozole Blanco" class="foto-platillo">
+        </article>
+      </div>
+    </section>
+
+    <!-- APARTADO DE CRÉDITOS -->
+    <section id="creditos" class="seccion-creditos" aria-labelledby="titulo-creditos">
+      <h2 id="titulo-creditos">Créditos</h2>
+      <p class="subtitulo-creditos">Redes sociales de la institución y del autor</p>
+
+      <div class="grid-creditos">
+        <!-- Institución -->
+        <article class="grupo-redes">
+          <h3>Institución</h3>
+          <ul class="lista-redes">
+            <li>
+              <a href="https://www.instagram.com/libertaduacm?dmpr=MXU2ZXJsNXNpc2NxaQ==" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <span class="icono-red icono-ig" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                  </svg>
+                </span>
+                <span class="texto-red">Instagram · @libertaduacm</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.facebook.com/share/19uP23hoh4/" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <span class="icono-red icono-fb" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V11H8v3h2v7h3v-7h2.2l.8-3H13V9.5c0-.28.22-.5.5-.5z"/>
+                  </svg>
+                </span>
+                <span class="texto-red">Facebook · @libertaduacm</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://youtube.com/@nadahumanomeesajeno3550?si=-LNKPoHkVmbT71Pd" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <span class="icono-red icono-yt" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.19 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81zM10 15.2V8.8l5.5 3.2-5.5 3.2z"/>
+                  </svg>
+                </span>
+                <span class="texto-red">YouTube · @nadahumanomeesajeno3550</span>
+              </a>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Autor -->
+        <article class="grupo-redes">
+          <h3>Autor</h3>
+          <ul class="lista-redes">
+            <li>
+              <a href="https://www.instagram.com/bnr.x04?gwpx=MjhhamVtNTd1aHpy" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <span class="icono-red icono-ig" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                  </svg>
+                </span>
+                <span class="texto-red">Instagram · @bnr.x04</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.facebook.com/share/1eQbhmwpKZ/" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <span class="icono-red icono-fb" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V11H8v3h2v7h3v-7h2.2l.8-3H13V9.5c0-.28.22-.5.5-.5z"/>
+                  </svg>
+                </span>
+                <span class="texto-red">Facebook · @bnr.x04</span>
+              </a>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="pie-creditos">
+        <a href="#" class="btn-volver-arriba">↑ Volver arriba</a>
+      </div>
+    </section>
+  </main>
+
+  <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+
+  <script>
+    (function () {
+      const audio = document.getElementById("musica-fondo");
+      if (!audio) return;
+
+      const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+      const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+      if (tiempoGuardado) {
+        audio.currentTime = parseFloat(tiempoGuardado) || 0;
+      }
+
+      function iniciarMusica() {
+        audio.play().then(() => {
+          sessionStorage.setItem("benys_audio_activa", "true");
+        }).catch(() => {});
+      }
+
+      if (estabaActiva === "true") {
+        iniciarMusica();
+      }
+
+      function alInteractuar() {
+        iniciarMusica();
+        document.removeEventListener("pointerdown", alInteractuar);
+        document.removeEventListener("keydown", alInteractuar);
+      }
+
+      document.addEventListener("pointerdown", alInteractuar, { once: true });
+      document.addEventListener("keydown", alInteractuar, { once: true });
+
+      window.addEventListener("beforeunload", () => {
+        sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+      });
+    })();
+  </script>
+
+  <script src="Información_de_contacto.js"></script>
+</body>
+</html>

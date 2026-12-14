@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lasaña Poblana - Recetas Favoritas</title>
+  <link rel="stylesheet" href="Lasaña_Poblana.css">
+</head>
+<body class="receta-detallada">
+
+  <!-- Navegación Superior -->
+  <header class="navegacion-sitio">
+    <div class="contenedor-nav">
+      <a href="Recetas.html" class="logo-sitio">Recetas Favoritas</a>
+      <nav class="enlaces-sitio">
+        <a href="Index.html">Inicio</a>
+        <a href="Recetas.html" class="enlace-activo">Recetas</a>
+        <a href="Recetas.html#favoritas">Favoritos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="contenedor-principal">
+    <h1 class="titulo-platillo">Lasaña Poblana</h1>
+
+    <div class="cuadricula-receta">
+      <!-- Columna Izquierda: Imagen del Platillo -->
+      <div class="bloque-imagen">
+        <img src="Lasaña poblana.jpg" alt="Lasaña poblana horneada con crema y queso gratinado" class="imagen-visual">
+      </div>
+
+      <!-- Columna Derecha: Información de la Receta -->
+      <div class="bloque-datos">
+
+        <!-- Sección de Ingredientes con casillas circulares -->
+        <section class="seccion-ingredientes">
+          <h2>Ingredientes</h2>
+          <ul class="lista-ingredientes-check">
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>10 chiles poblanos</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>¼ de cebolla fileteada</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 pechuga de pollo cocida y desmenuzado</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Media taza de crema</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>¼ de queso manchego</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>¼ de queso oaxaca deshebrado</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Aceite</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 diente de ajo finamente picado</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>¼ de champiñones fileteado</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 taza de granos de elote</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Sal al gusto</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 manojo de cilantro</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Láminas de pasta para lasaña</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 rico pollo</span>
+              </label>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Sección de Instrucciones -->
+        <section class="seccion-instrucciones">
+          <h2>Instrucciones</h2>
+          <ol class="lista-pasos">
+            <li>Pelar los chiles poblanos y desvenarlos, cortarlos en tiras cortas y reserva.</li>
+            <li>En un sartén a fuego medio calienta aceite suficiente para sofreír la cebolla con el ajo, una vez que la cebolla cambia de color agregar los champiñones y continúa la cocción hasta que suelten sus jugos.</li>
+            <li>Agrega el pollo desmenuzado, el elote, la crema y 7 chiles poblanos cortados. Sazonar con sal al gusto, cocinar y reservar.</li>
+            <li>En la licuadora licuar ½ taza de crema con tantita leche para que no sea espesa y agregar un cubo de rico pollo y los chiles poblanos restantes hasta que se haga una crema.</li>
+            <li>En agua hirviendo humecta las láminas de pasta (según las indicaciones del empaque) y en un refractario grande hacer una cama de pasta, agregar un poco de la mezcla del pollo con chiles y verter tantita crema para cubrir la primera cama. Colocar otra cama de pasta y encima cubrir con láminas de queso manchego.</li>
+            <li>Repetir el paso anterior hasta que se llene el refractario y terminar poniendo queso manchego y queso oaxaca al gusto.</li>
+            <li>Llevar al microondas y dejar por 5 minutos en lo que se derrite el queso oaxaca.</li>
+            <li>Si es en horno precalentar a 180° y dejar por 5 minutos.</li>
+          </ol>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+
+  <script>
+    (function () {
+      const audio = document.getElementById("musica-fondo");
+      if (!audio) return;
+
+      const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+      const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+      if (tiempoGuardado) {
+        audio.currentTime = parseFloat(tiempoGuardado) || 0;
+      }
+
+      function iniciarMusica() {
+        audio.play().then(() => {
+          sessionStorage.setItem("benys_audio_activa", "true");
+        }).catch(() => {});
+      }
+
+      if (estabaActiva === "true") {
+        iniciarMusica();
+      }
+
+      function alInteractuar() {
+        iniciarMusica();
+        document.removeEventListener("pointerdown", alInteractuar);
+        document.removeEventListener("keydown", alInteractuar);
+      }
+
+      document.addEventListener("pointerdown", alInteractuar, { once: true });
+      document.addEventListener("keydown", alInteractuar, { once: true });
+
+      window.addEventListener("beforeunload", () => {
+        sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+      });
+    })();
+  </script>
+
+  <script src="Información_de_contacto.js"></script>
+
+</body>
+</html>

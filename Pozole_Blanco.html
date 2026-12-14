@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pozole (Blanco) - Recetas Favoritas</title>
+  <link rel="stylesheet" href="Pozole_Blanco.css">
+</head>
+<body class="receta-detallada">
+
+  <!-- Navegación Superior -->
+  <header class="navegacion-sitio">
+    <div class="contenedor-nav">
+      <a href="Recetas.html" class="logo-sitio">Recetas Favoritas</a>
+      <nav class="enlaces-sitio">
+        <a href="Index.html">Inicio</a>
+        <a href="Recetas.html" class="enlace-activo">Recetas</a>
+        <a href="Recetas.html#favoritas">Favoritos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="contenedor-principal">
+    <h1 class="titulo-platillo">Pozole (Blanco)</h1>
+
+    <div class="cuadricula-receta">
+      <!-- Columna Izquierda: Imagen del Platillo -->
+      <div class="bloque-imagen">
+        <img src="Pozole.png" alt="Plato de pozole blanco servido con rábano, lechuga, cebolla y limón" class="imagen-visual">
+      </div>
+
+      <!-- Columna Derecha: Información de la Receta -->
+      <div class="bloque-datos">
+
+        <!-- Sección de Ingredientes con casillas circulares -->
+        <section class="seccion-ingredientes">
+          <h2>Ingredientes</h2>
+          <ul class="lista-ingredientes-check">
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 kg de maíz pozolero precocido</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 kg de maciza</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 kg de codillo</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 cabeza de ajos</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Sal</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 manojo de rábano</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Lechuga</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 cebolla finamente picada</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Limón (al gusto)</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Orégano</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Salsa roja</span>
+              </label>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Sección de Instrucciones -->
+        <section class="seccion-instrucciones">
+          <h2>Instrucciones</h2>
+          <ol class="lista-pasos">
+            <li>Poner a cocer en olla exprés el maíz con la cabeza de ajo, por 1 hora a partir de que empieza a sonar.</li>
+            <li>En otra olla poner a coser la carne con 1 cucharada de sal de colima, hasta que esté suave.</li>
+            <li>Una vez cosida la carne, se saca y deshebra, reservar.</li>
+            <li>Cambiar el maíz cocido a una olla pozolera y agregar el caldo de la carne (retirar el ajo).</li>
+            <li>Servir en un plato hondo primero la carne al gusto y encima el caldo con maíz.</li>
+            <li>Preparar con orégano, lechuga, limón, rábano y cebolla al gusto. También se puede acompañar con tostadas, queso y crema.</li>
+          </ol>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+
+  <script>
+    (function () {
+      const audio = document.getElementById("musica-fondo");
+      if (!audio) return;
+
+      const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+      const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+      if (tiempoGuardado) {
+        audio.currentTime = parseFloat(tiempoGuardado) || 0;
+      }
+
+      function iniciarMusica() {
+        audio.play().then(() => {
+          sessionStorage.setItem("benys_audio_activa", "true");
+        }).catch(() => {});
+      }
+
+      if (estabaActiva === "true") {
+        iniciarMusica();
+      }
+
+      function alInteractuar() {
+        iniciarMusica();
+        document.removeEventListener("pointerdown", alInteractuar);
+        document.removeEventListener("keydown", alInteractuar);
+      }
+
+      document.addEventListener("pointerdown", alInteractuar, { once: true });
+      document.addEventListener("keydown", alInteractuar, { once: true });
+
+      window.addEventListener("beforeunload", () => {
+        sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+      });
+    })();
+  </script>
+
+</body>
+</html>

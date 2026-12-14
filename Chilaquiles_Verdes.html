@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chilaquiles Verdes - Recetas Favoritas</title>
+  <link rel="stylesheet" href="Chilaquiles_Verdes.css">
+</head>
+<body class="receta-detallada">
+
+  <!-- Navegación Superior -->
+  <header class="navegacion-sitio">
+    <div class="contenedor-nav">
+      <a href="Recetas.html" class="logo-sitio">Recetas Favoritas</a>
+      <nav class="enlaces-sitio">
+        <a href="Index.html">Inicio</a>
+        <a href="Recetas.html" class="enlace-activo">Recetas</a>
+        <a href="Recetas.html#favoritas">Favoritos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="contenedor-principal">
+    <h1 class="titulo-platillo">Chilaquiles Verdes</h1>
+
+    <div class="cuadricula-receta">
+      <!-- Columna Izquierda: Imagen del Platillo -->
+      <div class="bloque-imagen">
+        <img src="Chilaquiles Verdes.jpg" alt="Plato con chilaquiles verdes con crema, cebolla y queso" class="imagen-visual">
+      </div>
+
+      <!-- Columna Derecha: Información de la Receta -->
+      <div class="bloque-datos">
+
+        <!-- Sección de Ingredientes con casillas circulares -->
+        <section class="seccion-ingredientes">
+          <h2>Ingredientes</h2>
+          <ul class="lista-ingredientes-check">
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>10 tomates verdes</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>2 chiles serranos</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 diente de ajo, finamente picado</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>2 chiles habanero</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 y ½ cebolla</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1/2 manojito de cilantro</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Aceite</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Crema</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Totopos</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>Queso manchego y/o canasto</span>
+              </label>
+            </li>
+            <li>
+              <label class="item-check">
+                <input type="checkbox">
+                <span>1 cubito de rico pollo</span>
+              </label>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Sección de Instrucciones -->
+        <section class="seccion-instrucciones">
+          <h2>Instrucciones</h2>
+          <ol class="lista-pasos">
+            <li>En una olla con suficiente agua poner los tomates verdes (sin cáscara) junto a los chiles y hervir a fuego medio.</li>
+            <li>Pasar los tomates, los chiles con un poco del agua en la que se cocieron a la licuadora, agregar ½ de cebolla, el manojo de cilantro, el diente de ajo y el rico pollo. Licuar hasta tener la mezcla homogénea.</li>
+            <li>En una olla grande poner 1 poco de aceite para cubrir la base de la olla y agregar la mezcla ya hecha y dejar que se sazone.</li>
+            <li>En un plato grande servir totopos al gusto.</li>
+            <li>Vertir los totopos en la salsa y con una cuchara revolver para que estén todos cubiertos de salsa.</li>
+            <li>Sacarlos con la cuchara y colocar una rebanada de queso manchego sobre los totopos y verter sobre el queso un poco más de salsa (al gusto).</li>
+            <li>Preparar con cebolla picada, queso canasto y crema.</li>
+          </ol>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <audio id="musica-fondo" src="Cancion Pagina.mp3" loop preload="auto"></audio>
+
+  <script>
+    (function () {
+      const audio = document.getElementById("musica-fondo");
+      if (!audio) return;
+
+      const tiempoGuardado = sessionStorage.getItem("benys_audio_tiempo");
+      const estabaActiva = sessionStorage.getItem("benys_audio_activa");
+
+      if (tiempoGuardado) {
+        audio.currentTime = parseFloat(tiempoGuardado) || 0;
+      }
+
+      function iniciarMusica() {
+        audio.play().then(() => {
+          sessionStorage.setItem("benys_audio_activa", "true");
+        }).catch(() => {});
+      }
+
+      if (estabaActiva === "true") {
+        iniciarMusica();
+      }
+
+      function alInteractuar() {
+        iniciarMusica();
+        document.removeEventListener("pointerdown", alInteractuar);
+        document.removeEventListener("keydown", alInteractuar);
+      }
+
+      document.addEventListener("pointerdown", alInteractuar, { once: true });
+      document.addEventListener("keydown", alInteractuar, { once: true });
+
+      window.addEventListener("beforeunload", () => {
+        sessionStorage.setItem("benys_audio_tiempo", audio.currentTime);
+      });
+    })();
+  </script>
+
+  <script src="Información_de_contacto.js"></script>
+
+</body>
+</html>
